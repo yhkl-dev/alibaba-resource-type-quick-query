@@ -1,899 +1,6944 @@
 {
   "ResourceTypes": [
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ACK::Cluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACK::Template",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ADB::DBCluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACM::Configuration",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ADB::DBClusterLakeVersion",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACM::Namespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ALB::Listener",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACS::ApplicationPod",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ALB::LoadBalancer",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACS::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ALB::ServerGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACS::ImageCache",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::APIG::Gateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACS::VirtualCapacityReservation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::APIG::HttpApi",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACTIONTRAIL::AdvancedQueryTemplate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::APIG::Service",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACTIONTRAIL::AnalysisTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ARMS::GrafanaWorkspace",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACTIONTRAIL::HistoryDeliveryJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ARMS::Prometheus",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACTIONTRAIL::Trail",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ARMS::TraceApp",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ACTIONTRAIL::TrailLogging",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::AckOne::Cluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADB::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ActionTrail::Trail",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADB::BackupPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::AliKafka::ConsumerGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADB::DBCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::AliKafka::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADBLake::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::AliKafka::Topic",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADBLake::DBCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Alidns::DnsGtmInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADBLake::LakeStorage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Alidns::Domain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADBLake::ResourceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Alidns::GtmInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ADBLake::ResourceGroupAccountBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ApiGateway::Api",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::AScript",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ApiGateway::App",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::AccessLogEnable",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ApiGateway::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::Acl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::BPStudio::Application",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::AclAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Bastionhost::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::AdditionalCertificateAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CBWP::CommonBandwidthPackage",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::BackendServerAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CDN::Domain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::HealthCheckTemplate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CEN::CenBandwidthPackage",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::Listener",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CEN::CenInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::LoadBalancer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CEN::Flowlog",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::Rule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CEN::TransitRouter",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::Rules",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CEN::TransitRouterVbrAttachment",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::SecurityGroupAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CEN::TransitRouterVpcAttachment",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::SecurityPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CEN::TransitRouterVpnAttachment",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::ServerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CR::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::ServiceExtension",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CR::Namespace",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::StartZone",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CR::Repository",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ALB::ZoneShift",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ClickHouse::DBCluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AMQP::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ClickHouse::EnterpriseDBCluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AMQP::Binding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CloudFirewall::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AMQP::Exchange",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CloudSSO::Group",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AMQP::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::CloudStorageGateway::Gateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AMQP::OpenSourcePermission",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DBS::BackupPlan",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AMQP::Queue",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DCDN::Domain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AMQP::VirtualHost",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DCDN::IpaDomain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::ApiAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DRDS::DBInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Consumer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DRDS::PolarDBXInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::ConsumerAuthorizationRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DTS::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DataHub::Project",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Gateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DataV::Workspace",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::HttpApi",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DataWorks::DwResourceGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Operation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DataWorks::Project",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Plugin",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DdosBgp::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::PluginAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::DdosCoo::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::PluginClass",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Domain::Domain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Policy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::EAIS::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Portal",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::EBS::DedicatedBlockStorageCluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Route",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::EBS::DiskReplicaGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Service",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::EBS::DiskReplicaPair",
-      "Urls": {}
+      "ResourceType": "ALIYUN::APIG::Source",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECI::ContainerGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::AddonRelease",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECI::ImageCache",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::ApplyAlertRuleTemplate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECP::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::DeliverTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::AutoSnapshotPolicy",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::DispatchRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::CapacityReservation",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::EnvCustomJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::DedicatedHost",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::EnvPodMonitor",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::Disk",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::EnvServiceMonitor",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::ElasticityAssurance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::Environment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::Image",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::EnvironmentFeature",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::IntegrationExporter",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::KeyPair",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::ManagedPrometheus",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::NetworkInterface",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::RetcodeApp",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::SecurityGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::Rum",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ECS::Snapshot",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::TraceResource",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::EIP::EipAddress",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ARMS::XTraceApp",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ENS::Disk",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ASM::ServiceMesh",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ENS::Eip",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AgentIdentity::OAuth2CredentialProvider",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ENS::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AgentRun::Template",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ENS::Network",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Aligreen::AuditCallback",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ENS::VSwitch",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Aligreen::BizType",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ESA::Site",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Aligreen::Callback",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ESS::ScalingGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Aligreen::ImageLib",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Eflo::Cluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Aligreen::KeywordLib",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Eflo::HyperNode",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Aligreen::OssStockTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Eflo::Node",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::AccessControl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Ehpc::Cluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Api",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Eipanycast::AnycastEipAddress",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::App",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Elasticsearch::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Authorization",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Elasticsearch::Logstash",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Backend",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::EmrServerlessSpark::Workspace",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::CustomDomain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ExpressConnect::PhysicalConnection",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Dataset",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ExpressConnect::VirtualBorderRouter",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Deployment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ExpressConnectRouter::ExpressConnectRouter",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Group",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::FC::Service",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::GPDB::DBInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::IpControl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Ga::Accelerator",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::LogConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Ga::BandwidthPackage",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Plugin",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::GraphDatabase::DbInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::PluginAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::HBR::HanaInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::Signature",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::HBR::Vault",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::SignatureBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::HBase::Cluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::StageConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Hologram::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::TrafficControl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::KMS::Key",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::TrafficControlBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Lindorm::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::ApiGateway::VpcAccessConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Live::Domain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AppFlow::Chatbot",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::MSE::Cluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AppFlow::ChatbotFlow",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::MSE::Gateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AppFlow::ChatbotModel",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::MaxCompute::Project",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AppFlow::Connector",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::MessageService::Queue",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AppFlow::Flow",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::MessageService::Topic",
-      "Urls": {}
+      "ResourceType": "ALIYUN::AppFlow::UserAuthConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::MongoDB::DBInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BPStudio::Application",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::NAS::FileSystem",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BSS::ResourcePackage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::NAT::NatGateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BSS::WaitOrder",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::NLB::Listener",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Bailian::ApiKey",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::NLB::LoadBalancer",
-      "Urls": {}
+      "ResourceType": "ALIYUN::Bailian::Index",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::NLB::ServerGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::AutoOperationScript",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::OOS::Application",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::AutoOperationTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::OSS::Bucket",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::ExportConfigJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::OTS::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::Host",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::OceanBase::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::HostAccount",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Ons::Group",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::HostAccountUserGroupAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Ons::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Ons::Topic",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::PasswordTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::OpenSearch::AppGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::PasswordTaskHostAccountAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::PAI::Service",
-      "Urls": {}
+      "ResourceType": "ALIYUN::BastionHost::UserGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::PAIWorkspace::Workspace",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CAS::Certificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::PolarDB::DBCluster",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CAS::Order",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::PrivateLink::VpcEndpoint",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CAS::PcaCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::PrivateLink::VpcEndpointService",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CAS::SslCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::PrivateZone::Zone",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CAS::UserCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RAM::Group",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDDC::DedicatedHost",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RAM::Policy",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDDC::DedicatedHostAccount",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RAM::Role",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDDC::DedicatedHostGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RAM::User",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDDC::MyBase",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RDS::Custom",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDN::DeliverTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RDS::DBInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDN::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ROS::Stack",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDN::DomainConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ROS::StackGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDN::FcTrigger",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RTC::Application",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDN::StagingConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RealtimeCompute::VvpInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDN::SubTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::Redis::DBInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CDT::ResourcePackage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ResourceManager::Account",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenBandwidthLimit",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ResourceManager::Folder",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenBandwidthPackage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ResourceManager::ResourceDirectory",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenBandwidthPackageAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RocketMQ::ConsumerGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RocketMQ::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenInstanceAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::RocketMQ::Topic",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenRouteMap",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SCDN::Domain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenRouteService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SDDP::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::CenVbrHealthCheck",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SLB::AccessControlList",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::ChildInstanceRouteEntryToAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SLB::CACertificate",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::Flowlog",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SLB::LoadBalancer",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::InterRegionTrafficQosPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SLB::ServerCertificate",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::InterRegionTrafficQosQueue",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SLB::VServerGroup",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::RouteEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SLS::LogStore",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouter",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SLS::Project",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterCidr",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SMS::Template",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterGrantAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SSLCertificatesService::Certificate",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterMulticastDomainAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SWAS::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterPeerAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SearchEngine::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterPolicyTableAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::SelectDB::DBInstance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterRouteEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::TSDB::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterRouteTable",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::ThreatDetection::Instance",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterRouteTableAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VOD::Domain",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterRouteTableAssociationReplacement",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::Ipv4Gateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterRouteTablePropagation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::Ipv6Address",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterVbrAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::Ipv6Gateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterVpcAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::NetworkAcl",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CEN::TransitRouterVpnAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::PeerConnection",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::AddressBook",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::RouteTable",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::AllFwSwitch",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::VPC",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::ControlPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPC::VSwitch",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::FwSwitch",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPN::CustomerGateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPN::IpsecServer",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::NatFirewallControlPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPN::SslVpnClientCert",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::TrFirewall",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPN::SslVpnServer",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::TrFirewallRoutePolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPN::VpnAttachment",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::VpcFirewallCen",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPN::VpnConnection",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::VpcFirewallConfigure",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::VPN::VpnGateway",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CLOUDFW::VpcFirewallControlPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
     },
     {
-      "CodeMapping": {},
-      "ResourceType": "ACS::WAFV3::DefenseResource",
-      "Urls": {}
+      "ResourceType": "ALIYUN::CMS2::AddonRelease",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS2::AggTaskGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS2::IntegrationPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS2::ObserveGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS2::PrometheusInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS2::PrometheusView",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS2::ServiceObservability",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS2::Workspace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::BizTrace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::Contact",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::ContactGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::DynamicTagGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::EventRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::EventRuleTargets",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::GroupMetricRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::MetricRuleTargets",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::MetricRuleTemplate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::MetricRuleTemplateDeployment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::MonitorGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::MonitorGroupInstances",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::MonitoringAgent",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::MonitoringAgentProcess",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::Namespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::ResourceMetricRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::SiteMonitor",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CMS::SlsGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::ArtifactLifecycleRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::ChartNamespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::InstanceEndpointAclPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::InstanceV2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::InstanceVpcEndpointLinkedVpc",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::Namespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::RepoSyncRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::Repository",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::ScanRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::StorageDomainRoutingRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CR::UserInfo",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ASKCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::AnyCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ApplicationDeployment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ClusterAddons",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ClusterApplication",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ClusterHelmApplication",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ClusterNodePool",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::GrantPermissions",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ManagedEdgeKubernetesCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CS::ManagedKubernetesCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ClickHouse::DBCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ClickHouse::EnterpriseDBCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ClickHouse::EnterpriseDBClusterAccount",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ClickHouse::EnterpriseDBClusterBackupPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ClickHouse::EnterpriseDBClusterSecurityIP",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ClickHouse::SQLAccount",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ClickHouse::SynDb",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudPhone::Image",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudPhone::InstanceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudPhone::KeyPair",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudPhone::RunCommand",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::AccessAssignment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::AccessConfiguration",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::AccessConfigurationProvision",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::Directory",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::Group",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::PermissionPolicyToAccessConfigurationAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::SAMLIdentityProvider",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::SCIMServerCredential",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::SCIMSynchronization",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::User",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::UserProvision",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSSO::UserToGroupAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSiem::ImportLogTasksSubmission",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudSiem::UserSourceLogConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudStorageGateway::ExpressSync",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudStorageGateway::Gateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudStorageGateway::GatewayLogging",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::CloudStorageGateway::StorageBundle",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Cloudauth::FaceConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ComputeNest::IntranetConnectorEndpoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ComputeNest::ServiceInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Config::AggregateCompliancePack",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Config::Aggregator",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Config::CompliancePack",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Config::DeliveryChannel",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Config::ReportTemplate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Config::Rule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DATAHUB::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DATAHUB::Topic",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DBS::Download",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DBS::RestoreTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DCDN::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoS::OriginInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoS::Policy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoSPro::Port",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoSPro::PremiumInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoSPro::ProInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoSPro::SceneDefensePolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoSPro::SchedulerRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DDoSPro::WebRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DEVOPS::HostGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DEVOPS::Pipeline",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DEVOPS::PipelineRelations",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DEVOPS::PipelineRun",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DEVOPS::VariableGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DFS::AccessGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DFS::AccessRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DFS::FileSystem",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DFS::MountPoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DLF::Catalog",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DMS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DMS::Instance2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DMS::ScriptExecution",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DMS::User",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::AccessStrategy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::AddressPool",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::CacheDomain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::CloudGtmInstanceConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::CloudGtmMonitorTemplate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::CustomLine",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::DomainAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::DomainGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::DomainRecord",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::MonitorConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DNS::RecoveryPlan",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DRDS::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DRDS::DrdsDB",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DRDS::DrdsInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DTS::ConsumerChannel",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DTS::ConsumerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DTS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DTS::JobMonitorRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DTS::MigrationJob2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DTS::SubscriptionJob2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DTS::SynchronizationJob2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DashVector::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataLake::PartitionColumnStatistics",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataLake::TableColumnStatistics",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataLakeFormation::Catalog",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataLakeFormation::Permissions",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataLakeFormation::UserToRoleAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataLakeFormation::VpcConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataWorks::DataSourceSharedRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataWorks::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataWorks::ProjectMember",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataWorks::ProjectRole",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataWorks::ResourceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataWorks::ResourceGroupRelation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DataWorks::Route",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DirectMail::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::DirectMail::Ipfilter",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EAIS::ClientInstanceAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EAIS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EBS::DedicatedBlockStorageCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EBS::DiskReplicaGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EBS::DiskReplicaPair",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EBS::DiskReplicaPairAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECD::Bundle",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECD::DesktopGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECD::Desktops",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECD::NetworkPackage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECD::NetworkPackageAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECD::SimpleOfficeSite",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECD::UserDesktopGroupAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECI::ContainerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECI::ImageCache",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::Activation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::AssignIpv6Addresses",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::AssignPrivateIpAddresses",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::AutoProvisioningGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::AutoSnapshotPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::CapacityReservation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::CloneDisks",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::Command",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::CopyImage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::CustomImage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::DedicatedHost",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::DedicatedHostCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::DeploymentSet",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::DiagnosticReport",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::Disk",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::DiskAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::ElasticityAssurance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::ForwardEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::HpcCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::ImageComponent",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::ImagePipeline",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::ImagePipelineExecution",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::ImageSharePermission",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::InstanceClone",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::InstanceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::InstanceGroupClone",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::Invocation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::JoinSecurityGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::LaunchTemplate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::LaunchTemplateVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::NetworkInterface",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::NetworkInterfaceAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::NetworkInterfacePermission",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::PlanMaintenanceWindow",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::PrefixList",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::RamRoleAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::Route",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::RunCommand",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::RunCommandOfLifespan",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SNatEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SSHKeyPair",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SSHKeyPairAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SecurityGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SecurityGroupClone",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SecurityGroupEgress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SecurityGroupEgresses",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SecurityGroupIngress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SecurityGroupIngresses",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::Snapshot",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::SnapshotGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::VPC",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ECS::VSwitch",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::Application",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::ClusterMember",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::DeployGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::K8sApplication",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::K8sCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::K8sSlbBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::SwimmingLane",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::SwimmingLaneGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EDAS::UserDefineRegion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EHPC::AutoScaleConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EHPC::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EHPC::ClusterV2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EHPC::Queue",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EHPC::Users",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::Cluster2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::ClusterServiceConfigs",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::FlowProject",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::LivyCompute",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::SparkUserToRoleAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::SparkWorkspace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::SparkWorkspaceMember",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EMR::StarRocksInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::Disk",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::DiskInstanceAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::Image",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::InstanceSecurityGroupAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::KeyPair",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::Network",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::NetworkAcl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::NetworkAclAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::SecurityGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::Snapshot",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ENS::VSwitch",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::CacheRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::Certificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::ClientCaCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::ClientCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::CompressionRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::CustomList",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::CustomResponseCodeRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::CustomScenePolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::EdgeContainerApp",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::EdgeContainerAppRecord",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::HttpIncomingRequestHeaderModificationRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::HttpIncomingResponseHeaderModificationRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::HttpRequestHeaderModificationRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::HttpResponseHeaderModificationRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::HttpsApplicationConfiguration",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::HttpsBasicConfiguration",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::ImageTransform",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::Kv",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::KvNamespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::NetworkOptimization",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::OriginCaCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::OriginClientCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::OriginPool",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::OriginProtection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::OriginRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::Page",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::Record",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::RedirectRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::RewriteUrlRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::RoutineRoute",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::ScheduledPreloadExecution",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::ScheduledPreloadJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::Site",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::SiteDeliveryTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::SiteOriginClientCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::UrlObservation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::VideoProcessing",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::WafRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::WaitingRoom",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::WaitingRoomEvent",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESA::WaitingRoomRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::AlarmTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::AlarmTaskEnable",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::EciScalingConfiguration",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::LifecycleHook",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::LoadBalancerAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::ScalingConfiguration",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::ScalingGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::ScalingGroupEnable",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::ScalingRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::ScheduledTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::ServerGroupAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ESS::VServerGroupAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EdsUser::User",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Eflo::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Eflo::LniPrivateIpAddress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Eflo::NodeGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Eflo::Subnet",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Eflo::Vcc",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Eflo::Vpd",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ElasticSearch::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ElasticSearchServerless::App",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ElasticSearchServerless::Endpoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EventBridge::Agent",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EventBridge::ApiDestination",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EventBridge::Connection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EventBridge::EventStreaming",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::EventBridge::Rule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::AsyncInvokeConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::ConcurrencyConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::CustomDomain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::Function",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::FunctionInvoker",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::FunctionVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::LayerVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::ProvisionConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::Trigger",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC3::VpcBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::Alias",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::CustomDomain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::Function",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::FunctionInvoker",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::Layer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::ProvisionConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::Service",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::Trigger",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FC::Version",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FNF::Flow",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FNF::Schedule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FOAS::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::FOAS::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Flink::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Flink::InstanceV2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Flink::Member",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Flink::Namespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Flink::NamespaceV2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::Accelerator",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::Acl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::AclsListenerAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::ApplicationMonitor",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BandwidthPackage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BandwidthPackageAcceleratorAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BasicAccelerateIp",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BasicAccelerator",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BasicAcceleratorIpEndpointRelation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BasicEndpoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BasicEndpointGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::BasicIpSet",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::CertificatesListenerAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::EndpointGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::EndpointGroups",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::ForwardingRules",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::IpSets",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::Listener",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::LogStoreToEndpointGroupAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GA::ResourceAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::DBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::DBInstanceIPArray",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::DBResourceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::Database",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::ElasticDBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::ExternalDataService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::InstancePublicConnection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::JdbcDataSource",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::StreamingDataService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GPDB::SupabaseProject",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GWLB::Listener",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GWLB::LoadBalancer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GWLB::ServerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GraphDatabase::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::GraphDatabase::DbInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Green::InspectionConfigEnable",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::BackupClients",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::CrossAccount",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::DbAgent",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::DbPlan",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::DbVault",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::EcsBackupPlan",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::NasBackupPlan",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::OssBackupPlan",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::OtsBackupPlan",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::Policy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::ReplicationVault",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::RestoreJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBR::Vault",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBase::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HBase::MultiZoneCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::HDR::SitePair",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Hologram::Database",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Hologram::DatabasePermission",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Hologram::ExternalDatabase",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Hologram::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Hologram::SchemaPermission",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Hologram::TablePermission",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Hologram::User",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ICE::Category",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ICE::InsertMediaToSearchLib",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ICE::MediaInfo",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ICE::SearchLib",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ICE::UploadMedia",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IMM::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IMM::Project2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IOT::Device",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IOT::DeviceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IOT::Product",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IOT::ProductTopic",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IOT::Rule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::IOT::RuleAction",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KAFKA::Acl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KAFKA::ConsumerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KAFKA::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KAFKA::SaslUser",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KAFKA::Topic",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::Alias",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::ApplicationAccessPoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::Key",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::KeyVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::NetworkRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::Policy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::KMS::Secret",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Lindorm::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Lindorm::MultiZoneInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MNS::Queue",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MNS::Subscription",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MNS::Topic",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MOBI::App",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MONGODB::AuditPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MONGODB::GlobalSecurityIPGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MONGODB::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MONGODB::PrivateSrvNetworkAddress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MONGODB::ShardingInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MONGODB::ShardingNetworkPrivateAddress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MONGODB::ShardingNetworkPublicAddress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MPS::MediaWorkflow",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MPS::Pipeline",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MPS::TranscodeJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::Cluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::EngineNamespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::Gateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::Gateway2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::GatewayDomain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::GatewayRoute",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::GatewayService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::NacosConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::NacosService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::PluginConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::ServiceSource",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MSE::Znode",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MarketPlace::Order",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MaxCompute::Package",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MaxCompute::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MaxCompute::Quota",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MaxCompute::Role",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MaxCompute::Table",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::MaxCompute::UserToRoleAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Memcache::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Memcache::Whitelist",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Milvus::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::AccessGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::AccessRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::AgenticSpace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::AutoSnapshotPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::DataFlow",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::FileSystem",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::Fileset",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::LifecyclePolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::MountTarget",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::ProtocolMountTarget",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NAS::ProtocolService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLB::BackendServerAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLB::HdMonitorRegionConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLB::Listener",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLB::LoadBalancer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLB::SecurityGroupAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLB::SecurityPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLB::ServerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::NLS::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::ApplicationConnection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::ApplicationConnectionBind",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::ApplicationGroupDeployment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::DefaultPatchBaseline",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::DeployRevision",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::Execution",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::OpsItem",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::Parameter",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::PatchBaseline",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::SecretParameter",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::ServiceSettings",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::StateConfiguration",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OOS::Template",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::Bucket",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketAccessMonitor",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketCnameToken",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketDataRedundancyTransition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketLogging",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketOverwriteConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketPublicAccessBlock",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketReferer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketReplication",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketResponseHeader",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketStyle",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketUserDefinedLogFields",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::BucketWorm",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::Directory",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::ObjectAcl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::TableBucket",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::VectorBucket",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OSS::Website",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OTS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OTS::InstanceV2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OTS::SearchIndex",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OTS::Table",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OTS::VCUInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::OTS::VpcBinder",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::CodeSource",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Dataset",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::DatasetVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Experiment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Image",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Member",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::ModelVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Quota",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::ResourceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Run",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Service",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::UserConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::Workspace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::WorkspaceResource",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::WorkspaceResourceDlc",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::WorkspaceResourceFlink",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAI::WorkspaceResourceMaxCompute",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIDLC::Job",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIDLC::Tensorboard",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIDatasetAcc::Endpoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAILLMTrace::OnlineEvaluation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIPlugin::Campaign",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIPlugin::Group",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIPlugin::InferenceJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIPlugin::Signature",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIPlugin::Template",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PAIPlugin::TrainingJob",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::AITask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::AccountPrivilege",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::Application",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::ApplicationEndpointAddress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::Backup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::DBCluster",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::DBClusterAccessWhiteList",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::DBClusterEndpoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::DBClusterEndpointAddress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::DBNodes",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::Database",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::Extensions",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::GlobalDatabaseNetwork",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::GlobalSecurityIPGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::POLARDB::ParameterGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PVTZ::Rule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PVTZ::SyncEcsHost",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PVTZ::UserVpcAuthorization",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PVTZ::Zone",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PVTZ::ZoneRecord",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PVTZ::ZoneVpcBinder",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PaiDswApi::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PaiFeatureStore::Datasource",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PolarDBX::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PolarDBX::DBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PolarDBX::Database",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PrivateLink::VpcEndpoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PrivateLink::VpcEndpointService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::PrivateLink::VpcEndpointServiceAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::AccessKey",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::AppSecret",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::Application",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::AttachPolicyToGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::AttachPolicyToRole",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::AttachPolicyToUser",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::Group",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::LoginProfile",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::ManagedPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::OIDCProvider",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::RamAccountAlias",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::Role",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::SAMLProvider",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::SecurityPreference",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::User",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RAM::UserToGroupAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::ADInfo",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::AccountPrivilege",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::Connection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::DBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::DBInstanceClone",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::DBInstanceParameterGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::DBInstanceSecurityIps",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::DBProxy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::Database",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::MigrateTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::ParameterGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::PostgresExtensions",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::PrepayDBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::RDS::ReadOnlyDBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::REDIS::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::REDIS::AuditLogConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::REDIS::Connection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::REDIS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::REDIS::PrepayInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::REDIS::UpgradeVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::REDIS::Whitelist",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ5::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ5::Acl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ5::ConsumerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ5::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ5::Topic",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ::Group",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROCKETMQ::Topic",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::Assert",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::AutoEnableService",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::CustomResource",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::ResourceCleaner",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::Sleep",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::Stack",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::StackGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::StackInstances",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::WaitCondition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ROS::WaitConditionHandle",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::Account",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::ControlPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::ControlPolicyAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::DelegatedAdministrator",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::DeliveryChannel",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::Folder",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::Handshake",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::MessageContact",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::MultiAccountDeliveryChannel",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::PolicyAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::ResourceDirectory",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::ResourceGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::ResourceShare",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::ResourceShareAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::Role",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::SavedQuery",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::ServiceLinkedRole",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ResourceManager::SharedTarget",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::Application",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::ApplicationScalingRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::ConfigMap",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::Ingress",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::Namespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::NlbBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::Secret",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAE::SlbBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::ACL",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::ACLAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::ACLRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::App",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::AppUser",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::CloudConnectNetwork",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::GrantCcnToCen",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::Qos",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::QosAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::QosCar",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::QosPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::SerialNumberBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::SmartAccessGateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SAG::SmartAccessGatewayBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SELECTDB::DBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::AccessControl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::AccessLogsAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::BackendServerAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::BackendServerToVServerGroupAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::CaCertificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::Certificate",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::DomainExtension",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::Listener",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::LoadBalancer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::LoadBalancerClone",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::MasterSlaveServerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::Rule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::TLSPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLB::VServerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Alert",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::AnalyzeProductLog",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::ApplyConfigToMachineGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Audit",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::CollectionPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::ConsumerGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Dashboard",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Etl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::EtlV2",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Index",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Logstore",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::LogtailConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::MachineGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::MetricStore",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::OssExport",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::OssExternalStore",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::ProjectPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::RdsExternalStore",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::Savedsearch",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::ServiceLog",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SLS::StoreView",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SWAS::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SWAS::Instances",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SWAS::RunCommand",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Sandbox::RunCommand",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::Sandbox::Sandbox",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SchedulerX::AppGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SchedulerX::Job",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SchedulerX::Namespace",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SchedulerX::WorkFlow",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::SearchEngine::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ServerlessDev::Project",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ServiceCatalog::Constraint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ServiceCatalog::ProductPortfolioAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ServiceCatalog::ProductVersion",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::TSDB::HiTSDBInstance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::TSDB::InfluxDBDatabase",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::TSDB::InfluxDBUser",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::AntiBruteForceRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::AttackPathSensitiveAssetConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::AttackPathWhitelist",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::BaselineStrategy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::ClientFileProtect",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::ContainerDefenseRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::CustomCheckItem",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::CustomCheckStandardPolicy",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::CycleTask",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::Group",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::HoneyPot",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::HoneypotNode",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::HoneypotPreset",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::HoneypotProbe",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::ImageEventOperation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::ResponseRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::VulWhitelist",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::ThreatDetection::WebLockConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VOD::EditingProject",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VOD::MessageCallback",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VOD::Storage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VOD::Watermark",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::AnycastEIP",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::AnycastEIPAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::BgpGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::BgpNetwork",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::BgpPeer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::CommonBandwidthPackage",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::CommonBandwidthPackageIp",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::CustomerGateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::DhcpOptionsSet",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::DhcpOptionsSetAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::EIP",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::EIPAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::EIPPro",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::EIPSegment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::EnhancedVpnGateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::FlowLog",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::ForwardEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::FullNatEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::GrantInstanceToCen",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::HaVip",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::HaVipAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::Ipam",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::IpamPool",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::IpamPoolAllocation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::IpamPoolCidr",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::IpamResourceDiscovery",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::IpamScope",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::IpsecServer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::Ipv4Gateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::Ipv6EgressRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::Ipv6Gateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::Ipv6InternetBandwidth",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::NatGateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::NatIp",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::NatIpCidr",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::NetworkAcl",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::NetworkAclAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::PeeringRouterInterfaceBinding",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::PeeringRouterInterfaceConnection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::PrefixList",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::PublicIpAddressPool",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::RouteTable",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::RouteTableAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::RouteTableAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::RouteTableWithGatewayAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::RouteTargetGroup",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::RouterInterface",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::SnatEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::SslVpnClientCert",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::SslVpnServer",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::TrafficMirrorFilter",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::TrafficMirrorSession",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::TrafficMirrorSessionSourcesAddition",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::TrafficQos",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::TrafficQosQueue",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::TrafficQosRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VSwitchCidrReservation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VcoRouteEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VirtualBorderRouter",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpcCidrBlockAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpcGatewayEndpoint",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpcGatewayEndpointAssociation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpcIpv6CidrAllocation",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpcPeerConnection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpnAttachment",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpnConnection",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpnGateway",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpnPbrRouteEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VPC::VpnRouteEntry",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::VS::Group",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF3::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF3::TGW",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF::AclRule",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF::Domain",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF::DomainConfig",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF::Instance",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF::LogServiceEnable",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "ALIYUN::WAF::WafSwitch",
+      "EntityType": "Resource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ACM::Configurations",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ACM::Namespaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ALB::LoadBalancers",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ALB::Zones",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Domain",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Domains",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Environment",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Environments",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Gateway",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Gateways",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::HttpApi",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::HttpApis",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Plugin",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::PluginClass",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::PluginClasses",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Plugins",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Route",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Routes",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Service",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::APIG::Services",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::Environment",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::Environments",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::GrafanaWorkspace",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::GrafanaWorkspaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::Prometheis",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::Prometheus",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::PrometheusAuthToken",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::PrometheusUrl",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::SyntheticTask",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::SyntheticTasks",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::XTraceApp",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ARMS::XTraceApps",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::Activity::Verifier",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ApiGateway::Apis",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ApiGateway::Apps",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ApiGateway::Groups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ApiGateway::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ApiGateway::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::AppFlow::UserAuthConfigs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::BPStudio::Application",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::BPStudio::Template",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CDDC::DedicatedHostGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CDDC::DedicatedHostGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CDN::Domain",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CDN::Domains",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CEN::CenBandwidthPackages",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CEN::CenInstances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CEN::CenRouteMaps",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CEN::TransitRouterAttachments",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CEN::TransitRouterPeerAttachments",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CEN::TransitRouterRouteTables",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CEN::TransitRouters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CLOUDFW::AddressBook",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CLOUDFW::AddressBooks",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS2::ServiceObservability",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS::AlarmContact",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS::AlarmContacts",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS::MonitorGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS::MonitorGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS::Namespace",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS::Namespaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CMS::SlsGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CR::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CR::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CR::Namespaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CR::Repositories",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CS::ClusterApplicationResources",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CS::ClusterNodePools",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CS::ClusterUserKubeconfig",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CS::KubernetesCluster",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CS::KubernetesClusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ClickHouse::DBCluster",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ClickHouse::DBClusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ClickHouse::EnterpriseDBCluster",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ClickHouse::EnterpriseDBClusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CloudPhone::Image",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CloudPhone::Images",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CloudPhone::KeyPair",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CloudPhone::KeyPairs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CloudStorageGateway::StorageBundle",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::CloudStorageGateway::StorageBundles",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ComputeNest::ServiceInstance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ComputeNest::ServiceInstances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DBS::BackupPlan",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DBS::BackupPlans",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DMS::Database",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DNS::DomainGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DNS::DomainRecords",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DNS::Domains",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DRDS::Account",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DRDS::Accounts",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DRDS::DrdsDB",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DRDS::DrdsDBs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DRDS::DrdsInstance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DRDS::DrdsInstances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DTS::JobMonitorRule",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DTS::JobMonitorRules",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DTS::MigrationInstances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DTS::MigrationJob",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DTS::MigrationJobs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DTS::SynchronizationJob",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DTS::SynchronizationJobs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DirectMail::Domain",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DirectMail::Domains",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DirectMail::Ipfilter",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::DirectMail::Ipfilters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EAIS::ClientInstanceAttachment",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EAIS::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EAIS::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EBS::DedicatedBlockStorageCluster",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EBS::DedicatedBlockStorageClusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EBS::DiskReplicaGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EBS::DiskReplicaGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EBS::DiskReplicaPair",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EBS::DiskReplicaPairs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECI::ImageCache",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECI::ImageCaches",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Activation",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Activations",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::AutoSnapshotPolicies",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::AutoSnapshotPolicy",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Command",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Commands",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::DedicatedHostCluster",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::DedicatedHostClusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::DedicatedHosts",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::DeploymentSet",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::DeploymentSets",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Disk",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::DiskCategories",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Disks",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::HpcCluster",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::HpcClusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Images",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::KeyPair",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::KeyPairs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::LaunchTemplate",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::LaunchTemplates",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::ManagedInstances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::NetworkInterfaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::RecommendInstanceTypes",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::SecurityGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::SecurityGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Snapshot",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Snapshots",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ECS::Zones",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EDAS::Applications",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EDAS::Clusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EDAS::UserDefineRegions",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EHPC::Nodes",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EIP::Address",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EIP::Addresses",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EMR::Cluster2",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::EMR::FlowProjects",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ENS::Image",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ENS::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ENS::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ESS::ScalingConfigurations",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ESS::ScalingGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ESS::ScalingRule",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ESS::ScalingRules",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::Eipanycast::AnycastEipAddress",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FC::Aliases",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FC::CustomDomains",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FC::Functions",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FC::Services",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FC::Triggers",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FNF::Flow",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FNF::Flows",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FNF::Schedule",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::FNF::Schedules",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GA::Acl",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GA::Acls",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GA::BandwidthPackage",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GA::BandwidthPackages",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GraphDatabase::Account",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GraphDatabase::Accounts",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GraphDatabase::DbInstance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::GraphDatabase::DbInstances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::HBR::Vault",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::HBR::Vaults",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::Hologram::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::Hologram::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KAFKA::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KAFKA::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KAFKA::Topic",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KAFKA::Topics",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::NetworkRule",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::NetworkRules",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::Policies",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::Policy",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::Secret",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::KMS::Secrets",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::Lindorm::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MNS::Queue",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MNS::Queues",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MNS::Subscription",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MNS::Subscriptions",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MNS::Topic",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MNS::Topics",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MOBI::Workspaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MONGODB::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MONGODB::InstanceClasses",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MONGODB::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MSE::Clusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::MSE::Gateways",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::NAS::AccessGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::NAS::AccessGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::NAS::FileSystem",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::NAS::FileSystems",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::NAS::Zones",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::NLB::LoadBalancer",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::NLB::LoadBalancers",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::GitCodeRepo",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::Parameter",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::PatchBaseline",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::PatchBaselines",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::SecretParameter",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::SecretParameters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::Template",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OOS::Templates",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OSS::Bucket",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OSS::Buckets",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OTS::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::OTS::Tables",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::Dataset",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::Datasets",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::Service",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::Services",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::Workspace",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::WorkspaceResourceDlc",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::WorkspaceResourceDlcs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::WorkspaceResourceFlink",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::WorkspaceResourceFlinks",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::WorkspaceResourceMaxCompute",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::WorkspaceResourceMaxComputes",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PAI::Workspaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::POLARDB::DBClusters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::POLARDB::DBNodeClasses",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::POLARDB::GlobalDatabaseNetwork",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::POLARDB::GlobalDatabaseNetworks",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::POLARDB::ParameterGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::POLARDB::ParameterGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PVTZ::Rule",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PVTZ::Rules",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PVTZ::Zone",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PVTZ::Zones",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PaiDswApi::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PaiDswApi::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PolarDBX::Account",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PolarDBX::Accounts",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PolarDBX::Database",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::PolarDBX::Databases",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RAM::AccountAlias",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RAM::Groups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RAM::Policies",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RAM::Role",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RAM::Roles",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RAM::User",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RAM::Users",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RDS::Accounts",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RDS::DBInstance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RDS::DBInstances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RDS::Databases",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::RDS::Zones",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::REDIS::Account",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::REDIS::Accounts",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::REDIS::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::REDIS::InstanceClasses",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::REDIS::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ5::ConsumerGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ5::ConsumerGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ5::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ5::Topic",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ::Groups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ::Topic",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROCKETMQ::Topics",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROS::StackGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ROS::StackInstance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ResourceManager::ResourceGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ResourceManager::ResourceGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SAE::Applications",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SAE::Namespace",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SAE::Namespaces",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::AccessControl",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::AccessControls",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::DomainExtension",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::DomainExtensions",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::LoadBalancer",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::LoadBalancerTCPListener",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::LoadBalancerTCPListeners",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::LoadBalancers",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::Rule",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::Rules",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::TLSPolicies",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::TLSPolicy",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::VServerGroup",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::VServerGroups",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLB::Zones",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLS::Logstores",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLS::Project",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SLS::Projects",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SWAS::Instance",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SWAS::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::Sandbox::SandboxConnection",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::SearchEngine::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ThreatDetection::AntiBruteForceRule",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ThreatDetection::AntiBruteForceRules",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::ThreatDetection::Instances",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VOD::EditingProject",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VOD::EditingProjects",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VOD::MessageCallback",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VOD::MessageCallbacks",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VOD::Storage",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VOD::Storages",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::BgpPeer",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::BgpPeers",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::CommonBandwidthPackage",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::CommonBandwidthPackages",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::CustomerGateway",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::CustomerGateways",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::FlowLog",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::FlowLogs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::HaVip",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::HaVips",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::Ipv4Gateway",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::Ipv4Gateways",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::NatGateway",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::NatGatewayZones",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::NatGateways",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::NatIpCidrs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::NetworkAcls",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::PrefixList",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::PrefixLists",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::PublicIpAddressPool",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::PublicIpAddressPools",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::RouteEntries",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::RouteTable",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::RouteTables",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::TrafficMirrorFilter",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::TrafficMirrorFilters",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::VSwitch",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::VSwitches",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::Vpc",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "DATASOURCE::VPC::Vpcs",
+      "EntityType": "DataSource",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::CS::Provision",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ComputeNest::AckArmsConfig",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ComputeNest::AckOrAcsCluster",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ComputeNest::ClusterHelmApplication",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ComputeNest::EcsSlsConfig",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ComputeNest::FluxGitHelmDeploy",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ComputeNest::FluxOciHelmDeploy",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ComputeNest::VpcAndVSwitch",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::FC::RunPythonScript",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::OOS::ExecuteAPI",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::OOS::ExecuteTemplate",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::OOS::Extension",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::RAM::TemporaryRole",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ROS::PythonCustomResource",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::ROS::PythonCustomResourceCreator",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::VPC::EIPs",
+      "EntityType": "Module",
+      "Provider": "ROS"
+    },
+    {
+      "ResourceType": "MODULE::ACS::VPC::OptionalVpcAndVSwitch",
+      "EntityType": "Module",
+      "Provider": "ROS"
     }
   ]
 }
